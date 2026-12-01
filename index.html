@@ -136,7 +136,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .logo{font-family:var(--font-h);font-weight:700;font-size:21px;text-decoration:none;background:#fff;border:3px solid var(--ink);
   border-radius:999px;padding:5px 18px 5px 8px;box-shadow:0 4px 0 var(--ink);display:flex;align-items:center;gap:8px;transition:transform .2s var(--spring)}
 .logo:hover{transform:rotate(-3deg) scale(1.04)}
-.logo .lg-face{width:34px;height:34px;border-radius:50%;overflow:hidden;border:2px solid var(--ink)}
+.logo .lg-face{width:34px;height:34px;border-radius:50%;overflow:hidden;border:2px solid var(--ink);background:var(--pink-l);display:grid;place-items:center}
+.logo .lg-face svg{width:34px;height:34px;margin-top:6px}
 .logo .lg-face img{width:100%;height:100%;object-fit:cover}
 .top-actions{display:flex;gap:10px;align-items:center}
 .icon-btn{width:50px;height:50px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);
@@ -194,9 +195,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
 .ready .hero-text>*{animation:fadeUp .8s var(--spring) backwards}
 .ready .hero-text>*:nth-child(1){animation-delay:.05s}
-.ready .hero-text>*:nth-child(3){animation-delay:.7s}
-.ready .hero-text>*:nth-child(4){animation-delay:.8s}
-.ready .hero-text>*:nth-child(5){animation-delay:.9s}
+.ready .hero-text>*:nth-child(2){animation-delay:.7s}
+.ready .hero-text>*:nth-child(3){animation-delay:.85s}
 .ready .hero-text>.title{animation:none}
 @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}}
 .hero-photo{position:relative;display:grid;place-items:center;min-height:480px}
@@ -282,9 +282,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .notebook p{margin:0 0 16px;font-size:18px;line-height:35px}
 .notebook .big{font-family:var(--font-hand);font-size:30px;line-height:35px;color:var(--pink-t);font-weight:700}
 .notebook mark{background:linear-gradient(transparent 55%,var(--pink-l) 55%);color:inherit;padding:0 2px}
-.now-list{list-style:none;padding:0;margin:8px 0 0}
-.now-list li{display:flex;gap:12px;align-items:center;margin:0;line-height:35px;font-weight:600}
-.now-list li span{font-size:20px}
 .washi{position:absolute;top:-16px;right:30px;width:110px;height:30px;transform:rotate(6deg);
   background:repeating-linear-gradient(-45deg,rgba(255,190,212,.95) 0 8px,rgba(255,255,255,.95) 8px 16px);border-radius:3px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -295,13 +292,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .stat .num{font-family:var(--font-h);font-weight:700;font-size:48px;line-height:1;display:block}
 .stat .lbl{font-weight:700;font-size:15px;display:block;margin-top:6px}
 .stat .em{position:absolute;top:-16px;right:-8px;font-size:30px;transform:rotate(12deg)}
-.passions{margin-top:22px;background:#fff;border:3px dashed var(--pink);border-radius:24px;padding:18px 20px}
-.passions h3{font-family:var(--font-h);margin:0 0 10px;font-size:20px}
-.passions .chips{margin:0}
-.ribbon{margin-top:70px;background:var(--pink-d);border-block:3px solid var(--ink);transform:rotate(-2deg);overflow:hidden;white-space:nowrap;padding:12px 0;box-shadow:0 6px 0 rgba(90,52,66,.15)}
-.ribbon-track{display:inline-flex;animation:marquee 30s linear infinite;font-family:var(--font-h);font-weight:600;font-size:22px;color:#fff}
-.ribbon-track span{padding:0 18px}
-.ribbon-track i{font-style:normal;color:var(--pink-l)}
 @keyframes marquee{to{transform:translateX(-50%)}}
 
 /* =========================================================
@@ -324,9 +314,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .face.back b{color:var(--pink-t)}
 .face.back .mini{position:absolute;width:80px;right:-8px;bottom:-14px;transform:rotate(-10deg)}
 .face.back .quote{font-family:var(--font-hand);font-size:70px;line-height:.4;color:var(--pink);height:30px}
-.hunt{margin:46px auto 0;max-width:660px;text-align:center;background:#fff;border:3px solid var(--ink);border-radius:28px;padding:12px 24px;
-  box-shadow:0 5px 0 var(--ink);font-weight:700}
-.hunt .paws{display:inline-block;font-size:22px;margin-right:6px;animation:wob 2s ease-in-out infinite}
 
 /* =========================================================
    experience: picnic basket cards
@@ -354,7 +341,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .exp-date{font-size:13px;font-weight:800;color:var(--ink-soft);margin-top:12px;display:block;letter-spacing:.2px}
 .exp-title{font-family:var(--font-h);font-weight:600;font-size:21px;line-height:1.2;display:block;margin-top:2px}
 .exp-org{display:block;color:var(--pink-t);font-weight:800;font-size:15px;margin-top:4px}
-.exp-open{margin-top:auto;padding-top:12px;font-family:var(--font-hand);font-size:21px;color:var(--ink-soft);display:block}
+.exp-open{margin-top:auto;padding-top:10px;font-size:22px;display:block;text-align:right;line-height:1}
 .exp-open b{display:inline-block;color:var(--pink-d)}
 .exp-card:hover .exp-open b{animation:spin 1.2s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -388,8 +375,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .vol-info h3{font-family:var(--font-h);font-size:21px;line-height:1.2;margin:10px 0 2px}
 .vol-org{margin:0;color:var(--pink-t);font-weight:800;font-size:15px;line-height:1.35}
 .vol-date{margin:4px 0 0;font-size:14px;color:var(--ink-soft);font-weight:700}
-.hours{display:flex;justify-content:center;margin:-22px 0 64px}
-.hours span{font-family:var(--font-h);font-weight:700;background:var(--butter);border:3px solid var(--ink);border-radius:20px;padding:6px 18px;box-shadow:0 4px 0 var(--ink);transform:rotate(-2deg);font-size:20px}
 
 /* =========================================================
    awards: sticker collection
@@ -447,11 +432,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .inst[hidden]{display:none}
 .notes-layer{position:absolute;inset:0;pointer-events:none;overflow:visible;z-index:5}
 .fnote{position:absolute;font-size:26px;font-weight:700;color:var(--pink-d);text-shadow:2px 2px 0 #fff}
-.music-facts{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
-.mf{background:var(--c);border:3px solid var(--ink);border-radius:24px;padding:18px 22px;box-shadow:0 5px 0 var(--ink);display:flex;gap:14px;align-items:center}
-.mf .e{font-size:40px}
-.mf b{font-family:var(--font-h);font-size:19px;display:block}
-.mf span{font-size:15px;font-weight:600}
 
 /* =========================================================
    contact: invitation
@@ -532,14 +512,36 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* =========================================================
    photo album + lightbox
    ========================================================= */
-.album{display:grid;grid-template-columns:repeat(12,1fr);gap:34px 30px;align-items:start}
-.snap{grid-column:span var(--span,4);position:relative;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:12px 12px 54px;
-  box-shadow:0 8px 0 var(--ink),0 24px 40px rgba(90,52,66,.16);transform:rotate(var(--rot,0deg));transition:transform .5s var(--spring),box-shadow .5s;text-align:center}
-.snap:hover{transform:rotate(0) scale(1.05);z-index:4;box-shadow:0 13px 0 var(--ink),0 36px 60px rgba(90,52,66,.24)}
-.snap .ph{display:block;overflow:hidden;border-radius:6px;border:2px solid var(--pink-l);background:var(--pink-xl)}
+.album{columns:3 300px;column-gap:30px}
+.win{--face:#f8e6ed;--lo:#c99aab;--dk:#5a3442;font-family:Tahoma,'MS Sans Serif','Segoe UI',Verdana,sans-serif;color:#2a1620;background:var(--face);
+  box-shadow:inset -1px -1px 0 var(--dk),inset 1px 1px 0 #fff,inset -2px -2px 0 var(--lo),inset 2px 2px 0 #fff6f9}
+.snap{display:inline-block;width:100%;margin:0 0 30px;break-inside:avoid;position:relative;padding:3px;border:0;border-radius:0;text-align:left;
+  box-shadow:inset -1px -1px 0 var(--dk),inset 1px 1px 0 #fff,inset -2px -2px 0 var(--lo),inset 2px 2px 0 #fff6f9,9px 11px 0 rgba(90,52,66,.16);
+  transition:transform .45s var(--spring),box-shadow .45s}
+.snap:hover{transform:translateY(-6px) scale(1.03);z-index:4;
+  box-shadow:inset -1px -1px 0 var(--dk),inset 1px 1px 0 #fff,inset -2px -2px 0 var(--lo),inset 2px 2px 0 #fff6f9,14px 18px 0 rgba(90,52,66,.2)}
+.win-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 3px 3px 6px;margin:1px;
+  background:linear-gradient(90deg,#b8306a,#ff9ebc);color:#fff;font-weight:700;font-size:13px;line-height:1.2}
+.snap:hover .win-bar{background:linear-gradient(90deg,#e2568a,#ffd0de)}
+.win-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win-ctrls{display:flex;gap:2px;flex:none}
+.win-ctrls i,.win-x{width:18px;height:16px;display:grid;place-items:center;font:900 10px/1 Tahoma,sans-serif;font-style:normal;color:#000;background:var(--face);border:0;padding:0;
+  box-shadow:inset -1px -1px 0 var(--dk),inset 1px 1px 0 #fff,inset -2px -2px 0 var(--lo)}
+.win-ctrls i:last-child,.win-x{margin-left:2px}
+.win-x:active{box-shadow:inset 1px 1px 0 var(--dk),inset -1px -1px 0 #fff}
+.win-body{display:block;margin:4px 4px 3px;padding:2px;background:#fff;box-shadow:inset 1px 1px 0 var(--lo),inset -1px -1px 0 #fff,inset 2px 2px 0 var(--dk)}
+.snap .ph{display:block;overflow:hidden}
 .snap img{width:100%;height:auto;display:block;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.snap:hover img{transform:scale(1.14)}
-.snap .cap{position:absolute;left:12px;right:12px;bottom:12px;font-family:var(--font-hand);font-size:22px;font-weight:700;line-height:1.05}
+.snap:hover img{transform:scale(1.12)}
+.win-status{display:block;margin:0 4px 2px;padding:3px 8px;font-size:13px;box-shadow:inset 1px 1px 0 var(--lo),inset -1px -1px 0 #fff}
+.w98btn{font:700 14px Tahoma,'MS Sans Serif',sans-serif;color:#000;background:#f8e6ed;border:0;padding:9px 16px;
+  box-shadow:inset -1px -1px 0 #5a3442,inset 1px 1px 0 #fff,inset -2px -2px 0 #c99aab,inset 2px 2px 0 #fff6f9,4px 5px 0 rgba(90,52,66,.2)}
+.w98btn:active{box-shadow:inset 1px 1px 0 #5a3442,inset -1px -1px 0 #fff,inset 2px 2px 0 #c99aab}
+.lb-fig.win{background:var(--face);border:0;border-radius:0;padding:3px;
+  box-shadow:inset -1px -1px 0 #5a3442,inset 1px 1px 0 #fff,inset -2px -2px 0 #c99aab,inset 2px 2px 0 #fff6f9,14px 18px 0 rgba(90,52,66,.22)}
+.lb-fig .win-bar{font-size:14px;padding:4px 4px 4px 8px}
+.lb-fig .lb-frame{border-radius:0}
+.lb-fig figcaption.win-status{font:14px/1.4 Tahoma,'MS Sans Serif',sans-serif;text-align:left;padding:4px 10px}
 .zoomhint{position:absolute;top:22px;right:22px;width:44px;height:44px;border-radius:50%;background:#fff;border:2.5px solid var(--ink);display:grid;place-items:center;font-size:19px;
   transform:scale(0) rotate(-30deg);transition:transform .4s var(--spring);box-shadow:0 3px 0 var(--ink);z-index:2}
 .snap:hover .zoomhint,.m-photo:hover .zoomhint{transform:scale(1) rotate(0)}
@@ -560,7 +562,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   pointer-events:none;background-repeat:no-repeat;background-color:#fff;transform:translate(-50%,-50%) scale(0);transition:transform .3s var(--spring)}
 .lens.on{transform:translate(-50%,-50%) scale(1)}
 .lb-close{position:absolute;top:18px;right:18px}
-.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);font:700 30px/1 var(--font-h);padding-bottom:4px}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%)}
 .lb-prev{left:22px}.lb-next{right:22px}
 .lb-prev:hover,.lb-next:hover{transform:translateY(-50%) scale(1.12)}
 .lb-tip{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:var(--font-hand);font-size:22px;margin:0;pointer-events:none}
@@ -587,9 +589,6 @@ button{font:inherit;color:inherit;cursor:pointer}
   .facts{grid-template-columns:1fr;max-width:420px;margin:0 auto}
   .vol-grid{grid-template-columns:repeat(2,1fr);row-gap:50px}
   .contact-grid{grid-template-columns:1fr}
-  .album{grid-template-columns:repeat(2,1fr)}
-  .snap{grid-column:span 1}
-  .snap:first-child{grid-column:span 2}
 }
 @media (max-width:640px){
   body{font-size:16px}
@@ -610,14 +609,12 @@ button{font:inherit;color:inherit;cursor:pointer}
   .wkey{font-size:13px}
   .wkey small,.bkey span{display:none}
   .zheng{padding:12px 30px 12px 46px;height:300px}
-  .music-facts{grid-template-columns:1fr}
   .invite-card{padding:44px 22px 36px}
   .friends-row button{width:64px}
   .sitter{width:90px}
   .sitter.s1{left:-6px}.sitter.s2{right:-6px}
   .modal-card{padding:30px 20px 22px}
-  .album{grid-template-columns:1fr;gap:34px}
-  .snap,.snap:first-child{grid-column:span 1}
+  .album{columns:1}
   .lightbox{padding:70px 12px 80px}
   #lbImg,.lb-fig figcaption{max-width:calc(100vw - 60px)}
   .lb-prev,.lb-next{top:auto;bottom:18px;transform:none}
@@ -691,7 +688,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <!-- ============ top bar ============ -->
 <header class="topbar">
   <a class="logo" href="#home" aria-label="Bailee Bai, back to top">
-    <span class="lg-face"><img src="assets/photos/face.webp" alt=""></span><span class="lg-name">bailee.bai</span>
+    <span class="lg-face" id="lgFace"></span><span class="lg-name">bailee.bai</span>
   </a>
   <div class="top-actions">
     <div class="friends-chip" id="friendsChip" title="Hidden picnic friends found"><span>🐾</span><span id="friendsCount">0/5</span><span class="fc-label">friends</span></div>
@@ -725,10 +722,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 
   <div class="hero-inner" id="heroInner">
     <div class="hero-text">
-      <span class="pill"><span class="dot"></span>Grade 12 · Laurel Heights SS</span>
       <h1 class="title" id="title" aria-label="Hi, I'm Bailee!"></h1>
       <p class="hero-sub">I love tech, STEM, entrepreneurship, the arts, and building and creating things!!</p>
-      <div class="chips" id="heroChips"></div>
       <div class="hero-cta">
         <a class="btn primary" href="#basket">Peek in my basket 🧺</a>
         <a class="btn" href="#contact">Say hi! 👋</a>
@@ -754,30 +749,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section id="about" class="section">
   <div class="peek-zone"><button class="peeker left" style="top:30%" data-friend="bunny" aria-label="A hidden bunny"></button></div>
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter one ~</p><h2>Hi, I am Bailee!</h2><p class="sub">a quick hello before we unpack the basket</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter one ~</p><h2>Hi, I am Bailee!</h2></header>
     <div class="about-grid">
       <div class="notebook reveal">
         <span class="washi"></span>
         <p class="big">hello hello! ♡</p>
-        <p>I love <mark>tech, STEM, entrepreneurship, the arts</mark>, and building and creating things!!</p>
-        <p>I have <mark>200+ volunteer hours</mark>, and I'm passionate about web development, startups, contributing to my community for important causes, and making sure diverse groups and youth voices are heard.</p>
-        <ul class="now-list">
-          <li><span>🎓</span>Grade 12 at Laurel Heights Secondary School</li>
-          <li><span>🏮</span>Founder of the Chinese Cultural Youth Organization</li>
-          <li><span>🚀</span>Logistics Executive at Incubator Hacks</li>
-          <li><span>🎼</span>Competing in guzheng (OMFA Provincials 3rd!)</li>
-        </ul>
+        <p>I'm passionate about <mark>web development</mark>, <mark>startups</mark>, contributing to my community for important causes, and making sure diverse groups and youth voices are heard.</p>
       </div>
       <div>
         <div class="stats" id="stats"></div>
-        <div class="passions reveal">
-          <h3>things I care about ✿</h3>
-          <div class="chips" id="passionChips"></div>
-        </div>
       </div>
     </div>
   </div>
-  <div class="ribbon" aria-hidden="true"><div class="ribbon-track" id="ribbon"></div></div>
 </section>
 
 <!-- ============ fun facts ============ -->
@@ -787,16 +770,15 @@ button{font:inherit;color:inherit;cursor:pointer}
     <button class="peeker right" style="top:22%" data-friend="chick" aria-label="A hidden chick"></button>
   </div>
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter two ~</p><h2>Fun facts</h2><p class="sub">tap a card to flip it over!</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter two ~</p><h2>Fun facts</h2><p class="sub">tap a card to flip it</p></header>
     <div class="facts" id="facts-grid"></div>
-    <p class="hunt reveal"><span class="paws">🐾</span> 5 picnic friends are hiding around the page. can you find them all?</p>
   </div>
 </section>
 
 <!-- ============ photo album ============ -->
 <section id="album" class="section">
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter three ~</p><h2>Snapshots from the picnic</h2><p class="sub">click any photo to zoom in, then hover for the magnifying glass 🔍</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter three ~</p><h2>Snapshots from the picnic</h2><p class="sub">click a window to open it 🔍</p></header>
     <div class="album" id="albumGrid"></div>
   </div>
 </section>
@@ -805,7 +787,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section id="basket" class="section cream">
   <div class="peek-zone"><button class="peeker right" style="top:58%" data-friend="bear" aria-label="A hidden bear"></button></div>
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter four ~</p><h2>What's in my basket</h2><p class="sub">leadership, tech, business, music and more. tap any card to open it up!</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter four ~</p><h2>What's in my basket</h2><p class="sub">tap a card to open it</p></header>
     <div class="filters reveal" id="filters" role="group" aria-label="Filter experiences"></div>
     <div class="exp-grid" id="expGrid"></div>
   </div>
@@ -815,7 +797,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section id="volunteer" class="section">
   <div class="wrap">
     <header class="sec-head reveal"><p class="kicker">~ chapter five ~</p><h2>Letters to my community</h2><p class="sub">click an envelope to read the letter inside</p></header>
-    <div class="hours reveal"><span>200+ hours of helping out ♡</span></div>
     <div class="vol-grid" id="volGrid"></div>
   </div>
 </section>
@@ -824,7 +805,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section id="awards" class="section cream">
   <div class="peek-zone"><button class="peeker bottom" style="left:8%" data-friend="frog" aria-label="A hidden frog"></button></div>
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter six ~</p><h2>My sticker collection</h2><p class="sub">awards and honours. tap a sticker to see the story</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter six ~</p><h2>My sticker collection</h2><p class="sub">tap a sticker to flip it</p></header>
     <div class="award-grid" id="awardGrid"></div>
   </div>
 </section>
@@ -832,7 +813,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <!-- ============ music ============ -->
 <section id="music" class="section">
   <div class="wrap">
-    <header class="sec-head reveal"><p class="kicker">~ chapter seven ~</p><h2>The music corner</h2><p class="sub">9 years of competitive piano and 6 years of guzheng. now it's your turn to play!</p></header>
+    <header class="sec-head reveal"><p class="kicker">~ chapter seven ~</p><h2>The music corner</h2><p class="sub">your turn to play!</p></header>
     <div class="music reveal" id="musicBox">
       <div class="music-top">
         <div class="tabs" role="tablist" aria-label="Instrument">
@@ -851,10 +832,6 @@ button{font:inherit;color:inherit;cursor:pointer}
         <p class="hint">sweep your mouse (or finger) across the strings to strum ~</p>
       </div>
       <div class="notes-layer" id="notesLayer"></div>
-    </div>
-    <div class="music-facts">
-      <div class="mf reveal" style="--c:var(--pink-l)"><span class="e">🎹</span><div><b>Competitive pianist · 2016–2025</b><span>First competitor to win the Jim Walker Memorial Trophy. OMFA Provincials nominee 4+ times.</span></div></div>
-      <div class="mf reveal" style="--c:var(--lav)"><span class="e">🎼</span><div><b>Competitive guzheng · 2020–now</b><span>3rd place at OMFA Provincials, Level 6. I also perform at LAMA concerts!</span></div></div>
     </div>
   </div>
 </section>
@@ -908,11 +885,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
   <div class="lb-bg" data-lbclose></div>
-  <figure class="lb-fig" id="lbFig"><span class="lb-frame" id="lbFrame"><img id="lbImg" alt=""><span class="lens" id="lens"></span></span><figcaption id="lbCap"></figcaption></figure>
-  <button class="icon-btn lb-close" data-lbclose aria-label="Close photo"><svg viewBox="0 0 24 24" fill="none" stroke="#5a3442" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <button class="icon-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
-  <button class="icon-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
-  <p class="lb-tip">hover for the magnifying glass · click to zoom way in</p>
+  <figure class="lb-fig win" id="lbFig">
+    <span class="win-bar"><span class="win-name" id="lbName"></span><span class="win-ctrls"><i aria-hidden="true">_</i><i aria-hidden="true">□</i><button class="win-x" data-lbclose aria-label="Close photo">✕</button></span></span>
+    <span class="win-body"><span class="lb-frame" id="lbFrame"><img id="lbImg" alt=""><span class="lens" id="lens"></span></span></span>
+    <figcaption class="win-status" id="lbCap"></figcaption>
+  </figure>
+  <button class="w98btn lb-prev" id="lbPrev" aria-label="Previous photo">◀ Back</button>
+  <button class="w98btn lb-next" id="lbNext" aria-label="Next photo">Next ▶</button>
+  <p class="lb-tip">hover to magnify · click to zoom</p>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"><span class="t-face" id="toastFace"></span><span id="toastText"></span></div>
@@ -1144,7 +1124,7 @@ const EXP = [
       'Helped run the two-day STEAM ICAC conference (7am–4pm) at Hart House in Toronto: registered and guided participants to the main entrance and judging room, and set up workshops and the opening and closing ceremonies.',
       'Built stronger leadership skills by managing the Bubble Bomb workshop.',
       'Will help manage workshops at the upcoming 2027 conference!'] },
-  { title: 'Founder and Finance Lead', org: 'Chinese Cultural Youth Organization', date: 'Sep 2025 – Present', place: 'Waterloo, ON · Hybrid', icon: '🏮', color: 'var(--pink-l)', tags: ['leadership', 'business'], present: true, photo: 0,
+  { title: 'Founder and Finance Lead', org: 'Chinese Cultural Youth Organization', date: 'Sep 2025 – Present', place: 'Waterloo, ON · Hybrid', icon: '🏮', color: 'var(--pink-l)', tags: ['leadership', 'business'], present: true,
     points: ['Founder and president of the student-led Chinese Cultural Club.', 'Hosted educational workshops that promote appreciation of Chinese culture and help students prepare for HSK exams.'],
     skills: ['Leadership', 'Budgeting'] },
   { title: 'Competitive Guzheng', org: 'The Royal Conservatory of Music', date: 'Sep 2020 – Present', place: '6+ years', icon: '🎼', color: 'var(--lav)', tags: ['music'], present: true,
@@ -1161,7 +1141,7 @@ const EXP = [
       'Ran a designated booth during the busiest nights (Christmas Eve and New Year\'s): set up the area, tracked Uber Eats, DoorDash, and Skip orders, handed orders to customers, and worked with the kitchen so every order came out right.',
       'Built strong time management, customer service, communication, and cash-handling skills.'],
     skills: ['Customer Relationship Management', 'Communication'], link: ['https://www.meiking.ca/', 'meiking.ca'] },
-  { title: 'SHAD Alumni', org: 'Shad Canada', date: 'Jul 2026 · 1 mo', place: 'Hamilton, ON · On-site', icon: '🌟', color: 'var(--butter)', tags: ['leadership', 'business'], photo: 1,
+  { title: 'SHAD Alumni', org: 'Shad Canada', date: 'Jul 2026 · 1 mo', place: 'Hamilton, ON · On-site', icon: '🌟', color: 'var(--butter)', tags: ['leadership', 'business'],
     points: [
       'Won the Best Business Plan award in the DE competition.',
       'Shad Olympics: House Team 1st place!',
@@ -1190,9 +1170,9 @@ const VOL = [
 
 const AWARDS = [
   { label: 'BEST', title: 'Best Use of ElevenLabs', issuer: 'Communihacks', date: 'Nov 2026', color: '#ffb3c9', desc: 'Won the Best Use of ElevenLabs prize at Communihacks.', projects: ['Royal Concerns', 'Pitch deck'] },
-  { label: 'BEST', title: 'Best Business Plan Award', issuer: 'SHAD McMaster 2026 · Shad Canada', date: 'Jul 2026', color: '#ffc6d9', desc: 'Our team\'s business plan for ProduceWise won Best Business Plan.', projects: ['ProduceWise pitch deck', 'Poster board', 'Business plan'], photo: 1 },
+  { label: 'BEST', title: 'Best Business Plan Award', issuer: 'SHAD McMaster 2026 · Shad Canada', date: 'Jul 2026', color: '#ffc6d9', desc: 'Our team\'s business plan for ProduceWise won Best Business Plan.', projects: ['ProduceWise pitch deck', 'Poster board', 'Business plan'] },
   { label: '3rd', title: 'OMFA Provincials: Guzheng Level 6', issuer: 'Ontario Music Festivals Association', date: 'Jun 2026', color: '#ffd6e3', desc: 'Placed 3rd at the OMFA Finals in the Level 6 Guzheng, Chinese instruments section.' },
-  { label: 'BEST', title: 'LHSS STEM Fair: Best Sector Award (Science)', issuer: 'Laurel Heights SS Engineering Execs', date: 'May 2026', color: '#ffb3c9', desc: 'Won Best in the Science sector for my Gas Pipeline Detector project.', projects: ['Gas Pipeline Detector', 'Booth'], photo: 2 },
+  { label: 'BEST', title: 'LHSS STEM Fair: Best Sector Award (Science)', issuer: 'Laurel Heights SS Engineering Execs', date: 'May 2026', color: '#ffb3c9', desc: 'Won Best in the Science sector for my Gas Pipeline Detector project.', projects: ['Gas Pipeline Detector', 'Booth'] },
   { label: '2nd', title: 'Industry 4.0 Challenge: High School Division', issuer: 'Industry 4.0 Challenge Design Team', date: 'Mar 2026', color: '#ffe4ec', desc: 'Placed 2nd in the high school division of the Industry 4.0 Challenge.', projects: ['I4 Challenge presentation'] },
   { label: 'FIRST', title: 'Jim Walker Memorial Trophy', issuer: 'Competitive piano · Walker Studios', date: 'Piano', color: '#ffc6d9', desc: 'The first competitor ever to win the Jim Walker Memorial Trophy, with a $500 scholarship.' },
   { label: '★', title: 'Kiwanis Music Festival: Level 9 Honour Roll', issuer: 'KW Kiwanis Music Festival', date: 'May 2024', color: '#ffd6e3', desc: 'Honour Roll mention in Level 9.' },
@@ -1336,8 +1316,6 @@ SECTIONS.forEach(([id]) => spy.observe(document.getElementById(id)));
 })();
 
 const chip = ([e, t, c], n) => `<button class="chip" data-n="${n}" style="--c:${c}">${e} ${t}</button>`;
-$('#heroChips').innerHTML = [['💻', 'Tech', '#fff'], ['🔬', 'STEM', '#fff'], ['🚀', 'Entrepreneurship', '#fff'], ['🎨', 'The arts', '#fff'], ['🛠️', 'Building things', '#fff']].map((c, i) => chip(c, [72, 76, 79, 84, 88][i])).join('');
-$('#passionChips').innerHTML = [['🌐', 'Web development', 'var(--sky)'], ['🚀', 'Startups', 'var(--butter)'], ['🤝', 'Community causes', 'var(--mint)'], ['📣', 'Youth voices', 'var(--pink-l)'], ['🌈', 'Diverse groups being heard', 'var(--lav)']].map((c, i) => chip(c, [67, 71, 74, 79, 83][i])).join('');
 $$('.chip').forEach(c => c.addEventListener('click', () => {
   c.classList.remove('wob'); void c.offsetWidth; c.classList.add('wob');
   Sound.blip(+c.dataset.n); const [x, y] = centerOf(c); burst(x, y, 8);
@@ -1355,6 +1333,7 @@ $('#polaroid').addEventListener('click', e => {
 
 /* critters that just say hi (hero sitters, contact row, footer parade) */
 $$('.sitter').forEach(s => { s.innerHTML = animal(s.dataset.critter); });
+$('#lgFace').innerHTML = animal('bunny');
 $('#friendsRow').innerHTML = ['bunny', 'cat', 'bear', 'chick', 'frog'].map(a => `<button data-critter="${a}" aria-label="${FRIEND_NAMES[a]} says hi">${animal(a)}</button>`).join('');
 const HELLOS = { bunny: 'see you at the next hackathon!', cat: 'meow! go say hi to Bailee ♡', bear: 'don\'t forget to connect on LinkedIn!', chick: 'tweet tweet! check out the Devpost!', frog: 'ribbit! thanks for visiting!' };
 $$('.sitter,#friendsRow button').forEach(b => b.addEventListener('click', e => {
@@ -1404,7 +1383,7 @@ if (!reduce) setInterval(() => {
 }, 3400);
 
 /* =========================================================
-   about: stats + ribbon
+   about: stats
    ========================================================= */
 const STATS = [[200, '+', 'volunteer hours', 'var(--pink-l)', '💗'], [EXP.length, '', 'roles & clubs', 'var(--butter)', '🧺'], [AWARDS.length, '', 'awards & honours', 'var(--mint)', '🏆'], [10, '+', 'years of music', 'var(--lav)', '🎶']];
 $('#stats').innerHTML = STATS.map(([n, plus, l, c, em], i) => `<button class="stat reveal" style="--c:${c};--d:${i * 90}ms" data-n="${n}" data-plus="${plus}"><span class="em">${em}</span><span class="num">0${plus}</span><span class="lbl">${l}</span></button>`).join('');
@@ -1423,8 +1402,6 @@ $$('.stat').forEach(s => {
   countIO.observe(s);
   s.addEventListener('click', e => { Sound.pop(); burst(e.clientX, e.clientY, 16); });
 });
-const RIB = ['tech', 'STEM', 'entrepreneurship', 'the arts', 'web dev', 'startups', 'community', 'youth voices', 'hackathons', 'piano', 'guzheng', 'swimming', 'yapping'];
-$('#ribbon').innerHTML = [...RIB, ...RIB].map(w => `<span>${w}</span><i>✿</i>`).join('');
 
 /* =========================================================
    fun facts
@@ -1432,7 +1409,7 @@ $('#ribbon').innerHTML = [...RIB, ...RIB].map(w => `<span>${w}</span><i>✿</i>`
 $('#facts-grid').innerHTML = FACTS.map((f, i) => `
   <button class="flip reveal" style="--c:${f.color};--d:${i * 110}ms" aria-label="Fun fact ${i + 1}. Tap to flip.">
     <span class="flip-inner">
-      <span class="face front"><span class="fact-emoji">${f.emoji}</span><span class="fact-n">fun fact #${i + 1}</span><span class="tap">tap to flip ↻</span></span>
+      <span class="face front"><span class="fact-emoji">${f.emoji}</span><span class="fact-n">fun fact #${i + 1}</span><span class="tap">↻</span></span>
       <span class="face back"><span class="quote">“</span><span class="ftxt">${f.html}</span>${animal(f.critter, 'mini')}</span>
     </span>
   </button>`).join('');
@@ -1446,18 +1423,19 @@ $$('.flip').forEach((c, i) => c.addEventListener('click', e => {
    photo album + zooming lightbox with magnifying glass
    ========================================================= */
 const PHOTOS = [
-  { src: 'assets/photos/calligraphy.webp', w: 1400, h: 1050, span: 7, rot: -2, cap: 'Lunar New Year calligraphy workshop ✿', alt: 'Students around a table with red paper and calligraphy brushes, with Happy New Year written on the whiteboard' },
-  { src: 'assets/photos/shad.webp', w: 844, h: 615, span: 5, rot: 2.5, cap: 'pitching ProduceWise at SHAD McMaster 🏆', alt: 'SHAD Canada teams presenting on stage, plus the ProduceWise poster board and booth' },
-  { src: 'assets/photos/gas-pipeline.webp', w: 506, h: 615, span: 4, rot: -3, cap: 'my Gas Pipeline Detector at the STEM Fair', alt: 'Gas Pipeline project board with laptops and a breadboard circuit' },
-  { src: 'assets/photos/paint-selfie.webp', w: 385, h: 276, span: 5, rot: 2, cap: 'me, but make it Windows 98 ♡', alt: 'Bailee making a silly face in a retro Paint window' },
-  { src: 'assets/photos/on-stage.webp', w: 480, h: 853, span: 3, rot: -2, cap: 'taking the mic on stage ♪', alt: 'Two students on a stage, one speaking into a microphone' }
+  { src: 'assets/photos/calligraphy.webp', file: 'calligraphy.jpg', w: 1400, h: 1050, cap: 'Lunar New Year calligraphy workshop ✿', alt: 'Students around a table with red paper and calligraphy brushes, with Happy New Year written on the whiteboard' },
+  { src: 'assets/photos/rooftop.webp', file: 'rooftop.jpg', w: 480, h: 645, cap: 'peace signs on the rooftop ✌', alt: 'Bailee and a friend making peace signs on a rooftop' },
+  { src: 'assets/photos/gas-pipeline.webp', file: 'gas_pipeline.jpg', w: 506, h: 615, cap: 'my Gas Pipeline Detector at the STEM Fair', alt: 'Gas Pipeline project board with laptops and a breadboard circuit' },
+  { src: 'assets/photos/shad.webp', file: 'shad_mcmaster.jpg', w: 844, h: 615, cap: 'pitching ProduceWise at SHAD McMaster 🏆', alt: 'SHAD Canada teams presenting on stage, plus the ProduceWise poster board and booth' },
+  { src: 'assets/photos/cpa-ambassadors.webp', file: 'cpa_ontario.jpg', w: 421, h: 285, cap: 'CPA Ontario ambassador day 💼', alt: 'Bailee and a friend holding up CPA Ontario lanyards and badges' },
+  { src: 'assets/photos/on-stage.webp', file: 'on_stage.jpg', w: 480, h: 853, cap: 'taking the mic on stage ♪', alt: 'Two students on a stage, one speaking into a microphone' }
 ];
 const photoBtn = i => `<button class="m-photo" data-photo="${i}" aria-label="Zoom in on photo: ${PHOTOS[i].alt}"><img src="${PHOTOS[i].src}" alt="${PHOTOS[i].alt}"><span class="zoomhint">🔍</span></button>`;
 $('#albumGrid').innerHTML = PHOTOS.map((p, i) => `
-  <button class="snap reveal" data-photo="${i}" style="--span:${p.span};--rot:${p.rot}deg;--d:${(i % 3) * 90}ms" aria-label="Zoom in on photo: ${p.alt}">
-    <span class="tape"></span>
-    <span class="ph"><img src="${p.src}" alt="${p.alt}" width="${p.w}" height="${p.h}" loading="lazy"></span>
-    <span class="cap">${p.cap}</span><span class="zoomhint">🔍</span>
+  <button class="win snap reveal" data-photo="${i}" style="--d:${(i % 3) * 90}ms" aria-label="Open photo: ${p.alt}">
+    <span class="win-bar"><span class="win-name">🖼️ ${p.file}</span><span class="win-ctrls" aria-hidden="true"><i>_</i><i>□</i><i>✕</i></span></span>
+    <span class="win-body"><span class="ph"><img src="${p.src}" alt="${p.alt}" width="${p.w}" height="${p.h}" loading="lazy"></span></span>
+    <span class="win-status">${p.cap}</span>
   </button>`).join('');
 
 const lb = $('#lightbox'), lbFig = $('#lbFig'), lbImg = $('#lbImg'), lbFrame = $('#lbFrame'), lens = $('#lens');
@@ -1468,6 +1446,7 @@ function setPhoto(i) {
   lbFrame.classList.remove('zoomed'); lens.classList.remove('on');
   lbImg.src = p.src; lbImg.alt = p.alt;
   $('#lbCap').textContent = p.cap;
+  $('#lbName').textContent = `🖼️ ${p.file} - Photo Viewer`;
   return lbImg.decode ? lbImg.decode().catch(() => {}) : Promise.resolve();
 }
 function flipFrom(el) {
@@ -1487,7 +1466,7 @@ function openLB(i, from) {
     void lbFig.offsetWidth;
     lbFig.style.transition = '';
     requestAnimationFrame(() => { lb.classList.add('open'); lbFig.style.transform = ''; lbFig.style.opacity = ''; Sound.zoomIn(); });
-    $('.lb-close', lb).focus({ preventScroll: true });
+    $('.win-x', lb).focus({ preventScroll: true });
   });
 }
 function closeLB() {
@@ -1617,7 +1596,7 @@ expGrid.innerHTML = EXP.map((e, i) => `
     <span class="exp-date">${e.date}</span>
     <span class="exp-title">${e.title}</span>
     <span class="exp-org">${e.org}</span>
-    <span class="exp-open">tap to open <b>✦</b></span>
+    <span class="exp-open" aria-hidden="true"><b>✦</b></span>
   </button>`).join('');
 const critterFor = i => ['bunny', 'cat', 'bear', 'chick', 'frog'][i % 5];
 const expHTML = (e, i) => `
@@ -1703,7 +1682,7 @@ $('#awardGrid').innerHTML = AWARDS.map((a, i) => `
   <button class="flip award reveal" style="--c:${a.color};--d:${(i % 4) * 80}ms" aria-label="${a.title}. Tap to flip for details.">
     <span class="flip-inner">
       <span class="face front">${rosette(a.color, a.label)}<span class="aw-title">${a.title}</span><span class="aw-issuer">${a.issuer}</span><span class="aw-date">${a.date}</span></span>
-      <span class="face back"><span class="aw-title">${a.title}</span><span class="adesc">${a.desc}</span>${a.photo != null ? `<span class="aw-photo" data-photo="${a.photo}"><img src="${PHOTOS[a.photo].src}" alt="" loading="lazy"></span>` : ''}${a.projects ? `<span class="tagrow">${a.projects.map(p => `<span class="tag">📎 ${p}</span>`).join('')}</span>` : ''}<span class="tap">tap to flip back ↻</span></span>
+      <span class="face back"><span class="aw-title">${a.title}</span><span class="adesc">${a.desc}</span>${a.photo != null ? `<span class="aw-photo" data-photo="${a.photo}"><img src="${PHOTOS[a.photo].src}" alt="" loading="lazy"></span>` : ''}${a.projects ? `<span class="tagrow">${a.projects.map(p => `<span class="tag">📎 ${p}</span>`).join('')}</span>` : ''}<span class="tap">↻</span></span>
     </span>
   </button>`).join('');
 $$('.award').forEach((c, i) => c.addEventListener('click', e => {
